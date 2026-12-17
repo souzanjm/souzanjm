@@ -9,7 +9,7 @@
 ![Blue Team](https://img.shields.io/badge/Focus-Blue%20Team-C99BAF?style=flat-square)
 ![Cybersecurity](https://img.shields.io/badge/Area-Cybersecurity-C99BAF?style=flat-square)
 
-[LinkedIn](YOUR_LINKEDIN) · [Email](mailto:YOUR_EMAIL)
+[LinkedIn](YOUR_LINKEDIN) · [Email](mailto:souza.tatiane2005@gmail.com)
 
 [🇧🇷 Português](README.pt-BR.md)
 
