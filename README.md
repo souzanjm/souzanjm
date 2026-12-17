@@ -1,74 +1,44 @@
-# 👩🏼‍💻 Tatiane Souza
+ <div align="center">
 
-### `Cybersecurity | Blue Team | Artificial Intelligence`
+<img src="assets/banner.png" width="100%" alt="Tati Cybersecurity">
 
-🇧🇷 Brazil | Cybersecurity & Technology Enthusiast
+### Tati | Cybersecurity
 
----
+**Aspiring Cybersecurity Professional**
 
-## 👋 About Me | Sobre mim
+![Blue Team](https://img.shields.io/badge/Focus-Blue%20Team-C99BAF?style=flat-square)
+![Cybersecurity](https://img.shields.io/badge/Area-Cybersecurity-C99BAF?style=flat-square)
 
-**PT-BR**
+[LinkedIn](YOUR_LINKEDIN) · [Email](mailto:YOUR_EMAIL)
 
-Olá! Sou Tatiane Souza, formada em Tecnologia em Análise e Desenvolvimento de Sistemas e entusiasta de tecnologia, cibersegurança e inteligência artificial.
+[🇧🇷 Português](README.pt-BR.md)
 
-Atualmente, estou direcionando meus estudos para **Cybersecurity, com foco em Blue Team e Security Operations Center (SOC)**, desenvolvendo conhecimentos em análise de logs, monitoramento de redes, identificação de ameaças e resposta a incidentes.
+</div>
 
-Também tenho interesse em **Inteligência Artificial**, especialmente Python, automação, IA generativa e Processamento de Linguagem Natural (NLP), explorando possibilidades de aplicação dessas tecnologias à segurança da informação.
+## About Me
 
-Acredito na aprendizagem prática e busco transformar meus estudos em projetos, laboratórios e documentações técnicas.
+Hi! I'm Tati, a Systems Analysis and Development graduate interested in cybersecurity, network security and defensive operations.
 
-**EN**
+Currently focused on developing my skills in **Blue Team and SOC**, combining theoretical learning with hands-on practice.
 
-Hello! I'm Tatiane Souza, a graduate in Systems Analysis and Development, passionate about technology, cybersecurity, and artificial intelligence.
 
-I'm currently focusing my studies on **Cybersecurity, particularly Blue Team and Security Operations Center (SOC)**, developing skills in log analysis, network monitoring, threat detection, and incident response.
+## Technologies & Tools
 
-I'm also interested in **Artificial Intelligence**, especially Python, automation, Generative AI, and Natural Language Processing (NLP), exploring how these technologies can be applied to information security.
-
-I believe in hands-on learning and aim to turn my studies into practical projects, labs, and technical documentation.
-
----
-
-## 🛡️ Areas of Interest | Áreas de Interesse
-
-- 🔵 Blue Team & SOC Operations
-- 🔍 Threat Detection & Log Analysis
-- 🌐 Network Security
-- 🚨 Incident Response
-- 🤖 Artificial Intelligence
-- 🐍 Python & Automation
-- 🧠 Generative AI & NLP
+<p align="left">
+  <img src="assets/icons/python.png" height="52">
+  <img src="assets/icons/linux.png" height="52">
+  <img src="assets/icons/kali-linux.png" height="52">
+  <img src="assets/icons/windows.png" height="52">
+  <img src="assets/icons/wireshark.png" height="52">
+  <img src="assets/icons/nmap.png" height="52">
+  <img src="assets/icons/virtualbox.png" height="52">
+  <img src="assets/icons/git.png" height="52">
+</p>
 
 ---
 
-**Currently exploring | Atualmente explorando:**
+<div align="center">
 
-- Nmap
-- VirtualBox
-- Wazuh
-- Security monitoring & log analysis
+*Always learning, always evolving.*
 
-
----
-
-## 📂 Projects | Projetos
-
-I'm building my cybersecurity portfolio through practical labs, technical research, and hands-on projects.
-
-Estou construindo meu portfólio de cibersegurança por meio de laboratórios práticos, pesquisas técnicas e projetos.
-
-*Projects will be documented as I progress in my studies.*
-
----
-
-## 📚 Currently Learning | Atualmente estudando
-
-- Cybersecurity fundamentals
-- Blue Team & SOC Level 1
-- Linux and networking fundamentals
-- Security monitoring and incident investigation
-- Python programming
-- Artificial Intelligence and automation
-
----
+</div>
