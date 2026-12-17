@@ -33,6 +33,9 @@ Currently focused on developing my skills in **Blue Team and SOC**, combining th
   <img src="assets/icons/nmap.png" height="52">
   <img src="assets/icons/virtualbox.png" height="52">
   <img src="assets/icons/git.png" height="52">
+
+ `Python` · `Linux` · `Kali` · `Windows` · `Wireshark` . `Nmap` . `VitualBox` . `Git`
+ 
 </p>
 
 ---
